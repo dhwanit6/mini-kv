@@ -7,7 +7,7 @@ A lightweight key-value store in Go focused on concurrent in-memory storage, wri
 ## Roadmap
 
 - [x] Concurrent in-memory key-value engine (`GET`, `SET`, `DELETE`) using `sync.RWMutex`
-- [ ] Unit tests and concurrent stress tests (`go test -race`)
+- [x] Unit tests and concurrent stress tests (`go test -race`)
 - [ ] Append-only Write-Ahead Log (WAL) with checksums and startup replay
 - [ ] HTTP/TCP node server
 - [ ] Leader-based replication with LSN-based follower sync
